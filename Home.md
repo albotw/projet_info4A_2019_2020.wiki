@@ -1,0 +1,1 @@
+Bienvenue sur la doc du projet d'Info4A !
